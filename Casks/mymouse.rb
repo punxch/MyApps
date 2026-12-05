@@ -1,8 +1,8 @@
 cask "mymouse" do
-  version "0.3.1"
-  sha256 "439786fd59ec2c6a0fd11ed885f017b831b6178907ef039e56bac306dddcb894"
+  version "0.3.4"
+  sha256 "49f4c6879dab5cfd5fe543753075cb52f4f949385767a82bb81ca916dd140cc8"
 
-  url "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.1/mymouse-0.3.1-macos-universal.zip"
+  url "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.4/mymouse-0.3.4-macos-universal.zip"
   name "MyMouse"
   desc "Share keyboard, mouse and clipboard between computers"
   homepage "https://github.com/punxch/MyApps/blob/main/docs/apps/mymouse.md"

@@ -30,11 +30,11 @@
         "    }",
         "}"
     ],
-    "version": "0.3.1",
+    "version": "0.3.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.1/mymouse-0.3.1-windows-x64.zip",
-            "hash": "37242e2a65ec6158a6738f0ad047943de7b430250ccfac9363c6fefcc05b0e4a"
+            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.4/mymouse-0.3.4-windows-x64.zip",
+            "hash": "052f75be02e82ea4a5d6016183f7ca4ca98e67f83a3be5f5d664eb1bea616b62"
         }
     }
 }
