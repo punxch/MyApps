@@ -22,7 +22,14 @@ scoop install myapps/mymouse
 
 在开始菜单打开 **MyMouse**。`mymouse` 命令可用于命令行操作。
 
-Windows 的 Scoop 和便携版在启动共享后台时会请求 UAC 确认。需要在登录后自动控制高权限窗口时，可选择 ZIP 中的管理员安装方式。先退出 MyMouse，在完整解压的目录中用 64 位 PowerShell 运行 `.\install-windows.ps1` 并确认 UAC。安装程序把应用放入 `%ProgramFiles%\MyMouse\app`，迁移当前用户的身份、配对和布局，并启用登录启动。托盘仍以普通权限运行，为该配置添加受信设备时需要管理员确认。
+Windows 的 Scoop 和便携版在启动共享后台时会请求 UAC 确认。需要在登录后自动控制高权限窗口时，可选用管理员安装。首次启用时，先从托盘退出 MyMouse，再用 64 位 PowerShell 运行以下命令并确认 UAC。
+
+```powershell
+$bundle = scoop prefix mymouse
+& (Join-Path $bundle 'install-windows.ps1') -Bundle $bundle
+```
+
+使用 ZIP 的用户可将 `$bundle` 设为完整解压后的目录。安装程序把应用放入 `%ProgramFiles%\MyMouse\app`，迁移当前用户的身份、配对和布局，并启用登录启动。托盘仍以普通权限运行，为该配置添加受信设备时需要管理员确认。
 
 macOS 使用 Homebrew：
 
@@ -59,7 +66,7 @@ macOS 登录自启是当前用户登录后的启动项。保留 FileVault；每�
 
 **从 0.1.2 或更早版本升级的 Mac 用户**：0.2.0 将设备身份保存在配置目录的 `identity.json`。旧版将身份保存在钥匙串。如果升级后提示已有配对但缺少身份文件，请恢复此配置原有的 `identity.json`（如有备份），或保留旧配置，使用新的配置目录与对端重新配对。对端若提示身份已变化，请先核对设备，再移除旧信任并重新配对。
 
-Windows 的 Scoop 安装步骤会将本安装目录已有的登录自启项迁移到 `current\mymouse.exe` 并启用后台模式，无需先打开新版界面。未启用自启的用户不会被自动启用；其他安装目录和自定义命令不会被修改。
+Windows 普通安装的 Scoop 更新会将本安装目录已有的登录自启项迁移到 `current\mymouse.exe` 并启用后台模式。未启用自启的用户不会被自动启用。其他安装目录和自定义命令保持不变。
 
 升级前先从托盘/菜单栏完全退出应用，升级后重新打开：
 
@@ -73,7 +80,9 @@ brew update
 brew upgrade --cask punxch/myapps/mymouse
 ```
 
-使用 Windows 管理员安装方式的用户需退出托盘，再从新版本 ZIP 运行安装脚本，以更新 `Program Files` 中的应用。Scoop 更新只更新其管理的副本。
+**Windows 管理员安装**：若当前用户已启用 MyMouse 管理员登录自启，且管理员版本较旧，Scoop 会自动调用包内安装脚本。确认 Windows 的 UAC 提示后，安装程序会更新 `Program Files` 中的应用，保留配对和布局。无需再次手动运行脚本。自启已关闭或注册项不匹配时，Scoop 会跳过管理员更新，以保留原设置。
+
+如果更新时 MyMouse 仍在运行，或你取消了 UAC，Scoop 副本可能已更新，管理员后台仍是旧版。先从托盘退出，再运行 `scoop update --force mymouse` 重试。管理员版本相同或更高时不会再次请求授权。
 
 卸载前先在设置中关闭登录自启，并完全退出应用；然后执行 `scoop uninstall mymouse` 或 `brew uninstall --cask punxch/myapps/mymouse`。配置、配对身份和系统权限保留，不会随着卸载被自动删除。使用自定义配置目录的用户应分别关闭对应配置的自启。
 
