@@ -2,26 +2,26 @@
     "schema_version": 1,
     "repository": "punxch/MyApps",
     "id": "mymouse",
-    "tag": "mymouse-v0.3.5",
-    "version": "0.3.5",
+    "tag": "mymouse-v0.3.6",
+    "version": "0.3.6",
     "assets": {
         "scoop/64bit": {
-            "name": "mymouse-0.3.5-windows-x64.zip",
-            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.5/mymouse-0.3.5-windows-x64.zip",
-            "id": 900315074,
-            "size": 18366716,
-            "updated_at": "2026-12-18T09:20:33Z",
-            "digest": "sha256:540b931aa144d1e6aaf0524105bbcc729bc3c1292a706c5f3884dbc177ac820e",
-            "sha256": "540b931aa144d1e6aaf0524105bbcc729bc3c1292a706c5f3884dbc177ac820e"
+            "name": "mymouse-0.3.6-windows-x64.zip",
+            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.6/mymouse-0.3.6-windows-x64.zip",
+            "id": 900429911,
+            "size": 18365986,
+            "updated_at": "2026-12-18T09:52:29Z",
+            "digest": "sha256:92125d72d9f74c672350cd2944a18609629147b48dec42d1c1464c0e2969e15f",
+            "sha256": "92125d72d9f74c672350cd2944a18609629147b48dec42d1c1464c0e2969e15f"
         },
         "homebrew/universal": {
-            "name": "mymouse-0.3.5-macos-universal.zip",
-            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.5/mymouse-0.3.5-macos-universal.zip",
-            "id": 900315071,
-            "size": 28777523,
-            "updated_at": "2026-12-18T09:20:46Z",
-            "digest": "sha256:fd4af746b97c34af11ed95f7daebbfc3dfacb0d34fa85fd7edb5bda014453710",
-            "sha256": "fd4af746b97c34af11ed95f7daebbfc3dfacb0d34fa85fd7edb5bda014453710"
+            "name": "mymouse-0.3.6-macos-universal.zip",
+            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.6/mymouse-0.3.6-macos-universal.zip",
+            "id": 900429908,
+            "size": 28774564,
+            "updated_at": "2026-12-18T09:52:39Z",
+            "digest": "sha256:4b6cac19b1fd2cfc8fdc47ee4dd853b7802a6ccf6c8a05ad10f111c6dda7cbd4",
+            "sha256": "4b6cac19b1fd2cfc8fdc47ee4dd853b7802a6ccf6c8a05ad10f111c6dda7cbd4"
         }
     }
 }

@@ -60,11 +60,11 @@
         "    Write-Warning \"MyMouse administrator update incomplete. $_ Quit MyMouse from the tray and retry with 'scoop update --force mymouse'.\"",
         "}"
     ],
-    "version": "0.3.5",
+    "version": "0.3.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.5/mymouse-0.3.5-windows-x64.zip",
-            "hash": "540b931aa144d1e6aaf0524105bbcc729bc3c1292a706c5f3884dbc177ac820e"
+            "url": "https://github.com/punxch/MyApps/releases/download/mymouse-v0.3.6/mymouse-0.3.6-windows-x64.zip",
+            "hash": "92125d72d9f74c672350cd2944a18609629147b48dec42d1c1464c0e2969e15f"
         }
     }
 }
